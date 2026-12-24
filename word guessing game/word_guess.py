@@ -12,10 +12,13 @@ words = [
 ]
 
 # Select a random word
-words = random.choice(words)
+word = random.choice(words)
+
+# Optional hint shown once before the game starts
+print(f"\nHint: The word starts with '{word[:2]}' and has {len(word)} letters.")
 
 # Store gussed characters
-guesses = ""
+guesses = " "
 
 # Store nunber of attemps
 turn = 12
@@ -37,23 +40,39 @@ while turn > 0:
     
     # check if the word has been gussed
     if failed == 0:
-        print("You Win!")
-        print("The word is: ", words)
+        print(f"\nCongratulations {name}, You Win!")
+        print(f"You guessed the word '{word}' with {turn} guesses left!")
         break
     
     # Get the user input
     
     guess = input("Guess the character: ").lower()
     
+    
+    # Allow winning immediately if user types the full word
+    if guess == word:
+        print(f"\nAwesome {name}, You Won!")
+        print(f"The word was: {word}")
+        break
+    
     # Validate input length
-    if len(guess) != 1:
-        print("Please enter a single character.")
+    if len(guess) != 1 or not guess.isalpha():
+        print("Please enter a single letter (or the full word).")
         continue
     
     # Check the duplicate guesses
     if guess in guesses:
-        print("You already guessed that character.")
+        turn -= 1
+        print(f"You already guessed '{guess}'! {turn} more guesses left.")
+        if turn == 0:
+            print(f"\nYou Lose, {name}!")
+            print(f"The word was: {word}")
         continue
+    
+    # If You win
+    if guess == word:
+        print("You won!", name, "The word was: ", word)
+        break
     
     
     # Store the guess
@@ -68,4 +87,9 @@ while turn > 0:
         # Check if user has lost
         if turn == 0:
             print("You Lose!")
-            print("The word was: ", words)
+            print("The word was: ", word)
+        else:
+            print(f"Nice! '{guess}' is in the word.")
+    
+    
+    
