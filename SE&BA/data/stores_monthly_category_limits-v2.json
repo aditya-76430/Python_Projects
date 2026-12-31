@@ -1,0 +1,1082 @@
+[
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 397500,
+    "current_spend": 184100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 168500,
+    "current_spend": 85000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 149500,
+    "current_spend": 69800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 131000,
+    "current_spend": 60800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 157500,
+    "current_spend": 120100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 136000,
+    "current_spend": 81200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 415500,
+    "current_spend": 208300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 246000,
+    "current_spend": 170600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 202500,
+    "current_spend": 180100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-001",
+    "store_name": "Metro Mart Central",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 85500,
+    "current_spend": 41600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 243000,
+    "current_spend": 119600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 116500,
+    "current_spend": 91700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 94000,
+    "current_spend": 75700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 90000,
+    "current_spend": 66000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 109500,
+    "current_spend": 106700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 96500,
+    "current_spend": 86500,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 272500,
+    "current_spend": 168200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 203000,
+    "current_spend": 152400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 138500,
+    "current_spend": 91400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-002",
+    "store_name": "City Fresh Plaza",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 58000,
+    "current_spend": 33700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 176500,
+    "current_spend": 119500,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 74500,
+    "current_spend": 72900,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 67000,
+    "current_spend": 60700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 59000,
+    "current_spend": 45200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 82000,
+    "current_spend": 59900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 63000,
+    "current_spend": 51100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 206500,
+    "current_spend": 105100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 105500,
+    "current_spend": 87900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 92000,
+    "current_spend": 66200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-003",
+    "store_name": "ValueHub Express",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 41500,
+    "current_spend": 32100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 352500,
+    "current_spend": 336800,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 176500,
+    "current_spend": 81200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 130500,
+    "current_spend": 119500,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 130000,
+    "current_spend": 63300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 175500,
+    "current_spend": 167000,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 151000,
+    "current_spend": 101800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 487000,
+    "current_spend": 271100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 287000,
+    "current_spend": 195800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 187500,
+    "current_spend": 90700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-004",
+    "store_name": "GreenBasket Superstore",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 94000,
+    "current_spend": 42700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 229000,
+    "current_spend": 106900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 115000,
+    "current_spend": 92500,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 102500,
+    "current_spend": 94100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 93000,
+    "current_spend": 81700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 117000,
+    "current_spend": 74600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 97500,
+    "current_spend": 78700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 300000,
+    "current_spend": 188900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 170500,
+    "current_spend": 117300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 132000,
+    "current_spend": 120600,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-005",
+    "store_name": "Prime Retail Outlet",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 67000,
+    "current_spend": 49700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 147000,
+    "current_spend": 73400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 79500,
+    "current_spend": 44800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 61500,
+    "current_spend": 59800,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 55500,
+    "current_spend": 53100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 67500,
+    "current_spend": 38200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 63500,
+    "current_spend": 30500,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 220500,
+    "current_spend": 161300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 130000,
+    "current_spend": 63200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 78500,
+    "current_spend": 72400,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-006",
+    "store_name": "Urban Essentials",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 36000,
+    "current_spend": 28700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 283500,
+    "current_spend": 158300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 116000,
+    "current_spend": 60200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 93000,
+    "current_spend": 78900,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 89500,
+    "current_spend": 67000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 105000,
+    "current_spend": 62000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 86500,
+    "current_spend": 52000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 292500,
+    "current_spend": 284100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 192000,
+    "current_spend": 142800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 121500,
+    "current_spend": 62100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-007",
+    "store_name": "Harborview Market",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 58000,
+    "current_spend": 44700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 268000,
+    "current_spend": 241700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 135000,
+    "current_spend": 121300,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 92000,
+    "current_spend": 41600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 92500,
+    "current_spend": 68700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 102000,
+    "current_spend": 97000,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 82000,
+    "current_spend": 52900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 279500,
+    "current_spend": 171400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 192500,
+    "current_spend": 154700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 145500,
+    "current_spend": 140600,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-008",
+    "store_name": "Summit General Store",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 68000,
+    "current_spend": 61800,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 354500,
+    "current_spend": 333200,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 169000,
+    "current_spend": 138900,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 145000,
+    "current_spend": 80600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 141000,
+    "current_spend": 128600,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 156500,
+    "current_spend": 97700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 143000,
+    "current_spend": 94600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 418000,
+    "current_spend": 403100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 250500,
+    "current_spend": 170400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 205000,
+    "current_spend": 147800,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-009",
+    "store_name": "Lakeside Supermart",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 82000,
+    "current_spend": 55900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 175500,
+    "current_spend": 148000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 78500,
+    "current_spend": 74800,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 68500,
+    "current_spend": 57000,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 59000,
+    "current_spend": 36700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 66500,
+    "current_spend": 44700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 61000,
+    "current_spend": 40600,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 185500,
+    "current_spend": 160700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 118000,
+    "current_spend": 95400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 95000,
+    "current_spend": 82800,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-010",
+    "store_name": "Cornerstone Retail",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 40000,
+    "current_spend": 31400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 426500,
+    "current_spend": 245000,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 171000,
+    "current_spend": 79200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 158500,
+    "current_spend": 77400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 137000,
+    "current_spend": 97500,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 177000,
+    "current_spend": 163400,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 127500,
+    "current_spend": 122100,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 467500,
+    "current_spend": 437700,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 297000,
+    "current_spend": 238700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 219000,
+    "current_spend": 169700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-011",
+    "store_name": "Horizon Mall Store",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 99500,
+    "current_spend": 73700,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Groceries & Staples",
+    "month": "2026-12",
+    "monthly_limit": 157000,
+    "current_spend": 91200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Fresh Produce",
+    "month": "2026-12",
+    "monthly_limit": 85500,
+    "current_spend": 60400,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Dairy & Bakery",
+    "month": "2026-12",
+    "monthly_limit": 57000,
+    "current_spend": 34300,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Beverages",
+    "month": "2026-12",
+    "monthly_limit": 62000,
+    "current_spend": 30500,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Personal Care",
+    "month": "2026-12",
+    "monthly_limit": 77000,
+    "current_spend": 63500,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Household Supplies",
+    "month": "2026-12",
+    "monthly_limit": 57500,
+    "current_spend": 40100,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Electronics & Accessories",
+    "month": "2026-12",
+    "monthly_limit": 196000,
+    "current_spend": 182200,
+    "status": "Near Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Apparel & Footwear",
+    "month": "2026-12",
+    "monthly_limit": 131000,
+    "current_spend": 98900,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Health & Wellness",
+    "month": "2026-12",
+    "monthly_limit": 82500,
+    "current_spend": 54200,
+    "status": "Within Limit"
+  },
+  {
+    "store_id": "STR-012",
+    "store_name": "Neighborhood Grocers",
+    "category_name": "Stationery & Office",
+    "month": "2026-12",
+    "monthly_limit": 42500,
+    "current_spend": 37100,
+    "status": "Near Limit"
+  }
+]
